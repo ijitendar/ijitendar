@@ -1,3 +1,4 @@
+![Jitendar Kaithi - AI and Business Analytics](banner.png)
 # 👋 Hi, I'm Jitendar Kaithi
 
 ### Business Development Professional | Aspiring AI Solutions Specialist
