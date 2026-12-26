@@ -1,16 +1,44 @@
-## Hi there 👋
+# 👋 Hi, I'm Jitendar Kaithi
 
-<!--
-**ijitendar/ijitendar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Development Professional | Aspiring AI Solutions Specialist
 
-Here are some ideas to get you started:
+I am a Computer Engineering graduate with 19 years
+of experience in Sales and Business Development,
+currently transitioning towards Business Analytics,
+Data Science and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Current Learning Focus
+
+- Python Programming
+- SQL and MySQL
+- Microsoft Excel and Power BI
+- Business Systems Analysis
+- Data Science and Machine Learning
+- Generative AI and Agentic AI
+- Intelligent Business Automation
+
+## 💼 Professional Background
+
+- BE in Computer Engineering
+- 19 years of Sales and Business Development experience
+- Business process improvement
+- Customer relationship management
+- Travel industry experience
+
+## 🎯 Project Roadmap
+
+- Travel Business Analytics Dashboard
+- Sales and Revenue Forecasting
+- Intelligent CRM Assistant
+- Enterprise RAG Assistant
+- AI-Powered Travel Planning System
+- Multi-Agent Business Automation Platform
+
+## 🌱 My Objective
+
+Combining business experience with modern AI
+technologies to solve real-world business problems.
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/jitendar-r-70a8861b2/)
